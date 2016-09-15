@@ -9,26 +9,26 @@ This machine answer the question :
 
 # COLLECTION SCHEME
 ### Table Clients
-1.  Application
-2. Company
-3. Key
-4. Secret
-5. Grants
+* Application
+* Company
+* Key
+* Secret
+* Grants
    * Scopes
-6. Expires
+* Expires
    * Time
    * Range
 
 ### Table Users
-1. Email
-2. Password
-3. Person
-4. Accesses
-* Application
-* Company
-* Scopes
-* Expire
-
-# Grant
-* Client Credential 
+* Email
 * Password
+* Person
+* Accesses
+  * Application
+  * Company
+  * Scopes
+  * Expire
+
+# Grant Type
+1. Client Credential
+2. Password
