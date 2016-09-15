@@ -14,7 +14,7 @@ This machine answer the question :
 * Key
 * Secret
 * Grants
-** Scopes
+* * Scopes
 * Expires
 ** Time
 ** Range
