@@ -15,7 +15,7 @@ This machine answer the question :
 * Secret
 * Grants
    * Scopes
-* Expires
+* Expire
    * Time
    * Range
 
@@ -27,6 +27,7 @@ This machine answer the question :
   * Application
   * Company
   * Scopes
+  * User
   * Expire
 
 # Grant Type
